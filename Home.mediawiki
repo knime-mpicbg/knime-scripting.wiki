@@ -81,5 +81,3 @@ The MATLAB back-end, also called mpicbg-matlab, is Published under the [http://w
 
 
 Feel welcome to contact us ([mailto:brandl@mpi-cbg.de Holger], [mailto:meyenhof@mpi-cbg.de Felix]) if you want to contribute to this project, have suggestions, found bugs, or want to tell us about your vision about how scripting languages might integrate into Knime<br>
-
-[[Category:Knime Tools Public]]
