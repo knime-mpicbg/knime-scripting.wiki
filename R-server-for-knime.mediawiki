@@ -1,4 +1,4 @@
-The R-server allows to other software to execute R-code, for example to produce plots. In particular there is [[Screen-Mining with Knime#R-Integration|KNIME]] that makes extensive use of R-plots.<br> An instance of the R-server is currently running on the '''tds-rserver''' <br> 
+The R-server allows to other software to execute R-code, for example to produce plots. In particular there is KNIME that makes extensive use of R-plots.<br> An instance of the R-server is currently running on the '''tds-rserver''' <br> 
 
 == How to setup an R-Server locally under Mac OSX?<br>  ==
 
