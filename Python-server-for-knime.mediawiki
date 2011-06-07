@@ -1,0 +1,35 @@
+==Preparation==
+install [http://www.python.org/ Python] on the machine. Then install the following packages packages:
+* [http://www.scipy.org/ scipy and numpy]
+* [http://matplotlib.sourceforge.net/ matplotlib]
+
+<br>
+
+==Installation==
+The latest stable mpicbg-python binaries are available [http://idisk-srv1.mpi-cbg.de/knime/scripting-backends/ here].
+
+
+Alternatively, if you have access to the SWENG repository you can find the package under:
+ svn+ssh://subversion-srv3/tds/utils/mpicbg-python
+The latest binaries are also part of the repository, or you compile them yourself.
+
+<br>
+
+== Launching ==
+
+To start the python server, use the command
+<pre>/etc/init.d/pyserver start </pre>
+To stop the python server, use the command
+<pre>/etc/init.d/pyserver stop </pre>
+<br>
+
+==Debugging==
+
+<br>
+
+==Connecting==
+Go to  ''KNIME &gt; Preferences &gt; KNIME &gt; Python Scriping'', to tell KNIME who to talk to.
+ host: localhost (or whatever IP or DNS of the machine you installed the back-end on)
+ port: 1198
+
+[[Category:Knime Tools Public]]
