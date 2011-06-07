@@ -16,7 +16,7 @@ The latest version the Scripting tools is available from the [http://tech.knime.
 = Scripting language support =
 
 == R ==
-The [http://www.r-project.org/ R] integration uses [http://rosuda.org/Rserve/ Rserve] as a back-end to communicate with your local R installation or one on a remote server. You can find a detailed description on how setup the back-end at the [[R-Server_for_KNIME|R-Server installation instructions]].
+The [http://www.r-project.org/ R] integration uses [http://rosuda.org/Rserve/ Rserve] as a back-end to communicate with your local R installation or one on a remote server. You can find a detailed description on how setup the back-end at the [[R server for knime|R-Server installation instructions]].
 
 
 == Python ==
