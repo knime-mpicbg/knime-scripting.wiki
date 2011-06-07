@@ -26,7 +26,7 @@ install.packages("IDPmisc")
 </pre>
 
 == Setting up RServe for remote access under Mac OSX  ==
-[[File:Launch_r-server_at_startup.png|thumb|right|350px||System Preferences > Acconts. adding the the bash script for automatic R-server startup when (re-) booting a MacOSx ]] 
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki-images/Launch_r-server_at_startup.png]] 
 
 To allow remote connections, you need to create a file (if it does not exist) /etc/Rserve.conf containing the following lines: 
 
