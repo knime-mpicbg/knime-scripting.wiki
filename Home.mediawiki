@@ -13,3 +13,62 @@ The latest version the Scripting tools is available from the [http://tech.knime.
 
 <br>
 
+=Scripting language support=
+
+== R ==
+The [http://www.r-project.org/ R] integration uses [http://rosuda.org/Rserve/ Rserve] as a back-end to communicate with your local R installation or one on a remote server. You can find a detailed description on how setup the back-end at the [[R server for knime|R-Server installation instructions]].
+
+
+== Python ==
+The [http://www.python.org/ Python]  integration runs with a local Python installation. But be ware of the necessary modules:
+*scipy 
+*numpy 
+*matplotlib
+*ordereddict (for python version < 2.7)
+To have a centralized and easy to maintain solution, there is the [[Python server for knime|mpicbg-python]] that can serve as an alternative back-end on a remote server. You can find a detailed description on how setup the backend [[Python server for knime|here]].
+
+== Groovy ==
+[http://groovy.codehaus.org/ Groovy] is the dynamic version of Java. It can run locally and uses the same JVM as KNIME itself. In other words it does not need an additional back-end, the nodes alone do the trick.
+
+
+== MATLAB ==
+The [http://www.mathworks.com/ MATLAB] integration uses [[Matlab server for knime|mpicbg-matlab]] as a backend to communicate with your local MATLAB installation or one on a remote server. You can find a detailed description on how setup the backend [[Matlab server for knime|here]].
+
+<br>
+
+= Scripting Templates =
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki-images/Templaterepository.png]]
+
+Our scripting framework is based on a template repository that contains rgg-templates along with description, categorization and optional previews (see screenshot). In contrast to similar products like RevoDeployR we've chosen a more simple but what we think more easy-to-use approach to deploy template collections. Templates are stored in plain text files that are supposed to follow a simple 3-fold header-description-templatecode schema. The desired template repository can be specified in the Knime preferences (iIndependenlty for each scripting language of course). By default the nodes link to template-files that focus on visualizations and processing-snippets used for HCS screening (Example: R plots, Example: R snippets). These templates supplement the HCS Tools. It is possible to hook in several template repository files at once by separating the URLS by semicolon: 
+
+ file:////Users/brandl/some-templates.txt;http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/R/figure-templates.txt
+
+<br> Here there are a couple of example templates.<br> To use '''R''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; R Scriping'' the following links in their respective field 
+
+ http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/R/figure-templates.txt
+ http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/R/openinr-templates.txt
+ http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/R/snippet-templates.txt
+
+To use '''Python''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Python Scriping'' the following links in their respective field 
+
+ http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/Python/figure-templates.txt
+ http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/Python/script-templates.txt
+
+To use '''MATLAB''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Matlab Scriping'' the following links in their respective field 
+
+ http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/Matlab/figure-templates.txt
+ http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/Matlab/script-templates.txt
+
+To use '''Groovy''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Groovy Scriping'' the following links in their respective field 
+
+ http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/Groovy/Groovy-templates.txt
+
+
+To learn more about the [[RGG-XML|RGG]] templates and see how to write them find detailed description and examples [[RGG-XML|here]]. 
+
+
+You can explore the current set of figure templates by visiting our  '''[http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/figure-template-gallery.html graph and plot gallery]''' or the '''[http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/script-template-gallery.html scripts gallery]'''
+
+<br>
+
+
