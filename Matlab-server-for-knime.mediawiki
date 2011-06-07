@@ -13,15 +13,15 @@ The latest binaries are also part of the repository, or you compile them yoursel
 <br>
 
 ==Launching==
-''<mpicbg-matlab root>'' designates the path to the module project folder.
+''*mpicbg-matlab root*'' designates the path to the module project folder.
 ===...from a matlab desktop===
 # launch matlab
-# execute <mpicbg-matlab root>/src/main/bin/startserver.m
-# indicate the binariers folder with ''mpicbg-matlab<version>.jar'' and it dependencies in it (''<mpicbg-matlab root>/bin'')
+# execute *mpicbg-matlab root*/src/main/bin/startserver.m
+# indicate the binariers folder with ''mpicbg-matlab*version*.jar'' and it dependencies in it (''*mpicbg-matlab root*/bin'')
 
 ===... from the terminal===
 Matlab can also be started from the terminal. With the following line you can start MATLAB and the server at once.
- matlab -r "cd <mpicbg-matlab root>;srv=startserver('<mpicbg-matlab root>/bin');"
+ matlab -r "cd *mpicbg-matlab root*;srv=startserver('*mpicbg-matlab root*/bin');"
 There is the possibility to start MATLAB in the headless mode, but this leads to erratic behaviour for the Matlab Plot Node and thus ist not recomended.
 
 This code above can be packed in a batch or shell-script to be evoqued at startup of the OS.
