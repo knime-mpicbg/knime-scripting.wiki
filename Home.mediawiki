@@ -32,7 +32,7 @@ To have a centralized and easy to maintain solution, there is the [[Python serve
 
 
 == MATLAB ==
-The [http://www.mathworks.com/ MATLAB] integration uses [[Matlab-Server_for_KNIME|mpicbg-matlab]] as a backend to communicate with your local MATLAB installation or one on a remote server. You can find a detailed description on how setup the backend [[Matlab-Server_for_KNIME|here]].
+The [http://www.mathworks.com/ MATLAB] integration uses [[Matlab server for knime|mpicbg-matlab]] as a backend to communicate with your local MATLAB installation or one on a remote server. You can find a detailed description on how setup the backend [[Matlab server for knime|here]].
 
 <br>
 
