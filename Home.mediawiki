@@ -25,7 +25,7 @@ The [http://www.python.org/ Python]  integration runs with a local Python instal
 *numpy 
 *matplotlib
 *ordereddict (for python version < 2.7)
-To have a centralized and easy to maintain solution, there is the [[Python_Server_for_KNIME|mpicbg-python]] that can serve as an alternative back-end on a remote server. You can find a detailed description on how setup the backend [[Python_Server_for_KNIME|here]].
+To have a centralized and easy to maintain solution, there is the [[Python server for knime|mpicbg-python]] that can serve as an alternative back-end on a remote server. You can find a detailed description on how setup the backend [[Python_Server_for_KNIME|here]].
 
 == Groovy ==
 [http://groovy.codehaus.org/ Groovy] is the dynamic version of Java. It can run locally and uses the same JVM as KNIME itself. In other words it does not need an additional back-end, the nodes alone do the trick.
