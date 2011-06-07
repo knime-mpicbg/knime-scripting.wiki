@@ -1,0 +1,41 @@
+==Preparation==
+install Matlab on the machine. '''Make sure the installation has all the necessairy toolboxes available'''. If multiple users access the web-server, matlab has to run under a "Netwrok concurrent license" (floating license).
+
+<br>
+
+==Installation==
+The latest binary release of mpicbg-matlab is available [http://idisk-srv1.mpi-cbg.de/knime/scripting-backends/ here].
+
+Alternatively, if you have access to the SWENG repository you can find the package under:
+ svn+ssh://subversion-srv3/tds/utils/mpicbg-matlab
+The latest binaries are also part of the repository, or you compile them yourself.
+
+<br>
+
+==Launching==
+''<mpicbg-matlab root>'' designates the path to the module project folder.
+===...from a matlab desktop===
+# launch matlab
+# execute <mpicbg-matlab root>/src/main/bin/startserver.m
+# indicate the binariers folder with ''mpicbg-matlab<version>.jar'' and it dependencies in it (''<mpicbg-matlab root>/bin'')
+
+===... from the terminal===
+Matlab can also be started from the terminal. With the following line you can start MATLAB and the server at once.
+ matlab -r "cd <mpicbg-matlab root>;srv=startserver('<mpicbg-matlab root>/bin');"
+There is the possibility to start MATLAB in the headless mode, but this leads to erratic behaviour for the Matlab Plot Node and thus ist not recomended.
+
+This code above can be packed in a batch or shell-script to be evoqued at startup of the OS.
+
+<br>
+
+==Connecting==
+Go to  ''KNIME &gt; Preferences &gt; KNIME &gt; Matlab Scriping'' to tell KNIME who to talk to.
+ host: localhost (or whatever IP or DNS you installed the back-end on)
+ port: 1198
+
+<br>
+
+==Debugging==
+Matlab allows java remote debugging. When matlab is started from the terminal use the ''-jbd'' option. Example:
+ matlab -jdb
+This runs matlab with the desktop interface with enabled java debugging on '''port 4444'''. The port can also be specified. Type ''matlab -help'' to learn more.
