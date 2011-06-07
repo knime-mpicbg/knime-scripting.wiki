@@ -31,5 +31,3 @@ To stop the python server, use the command
 Go to  ''KNIME &gt; Preferences &gt; KNIME &gt; Python Scriping'', to tell KNIME who to talk to.
  host: localhost (or whatever IP or DNS of the machine you installed the back-end on)
  port: 1198
-
-[[Category:Knime Tools Public]]
