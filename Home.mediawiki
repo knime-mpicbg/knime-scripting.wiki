@@ -37,8 +37,7 @@ The [http://www.mathworks.com/ MATLAB] integration uses [[Matlab server for knim
 <br>
 
 = Scripting Templates  =
-
-[[Image:Templaterepository.png|thumb|300px]] 
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki-images/Templaterepository.png]]
 
 Our scripting framework is based on a template repository that contains rgg-templates along with description, categorization and optional previews (see screenshot). In contrast to similar products like RevoDeployR we've chosen a more simple but what we think more easy-to-use approach to deploy template collections. Templates are stored in plain text files that are supposed to follow a simple 3-fold header-description-templatecode schema. The desired template repository can be specified in the Knime preferences (iIndependenlty for each scripting language of course). By default the nodes link to template-files that focus on visualizations and processing-snippets used for HCS screening (Example: R plots, Example: R snippets). These templates supplement the HCS Tools. It is possible to hook in several template repository files at once by separating the URLS by semicolon: 
 
