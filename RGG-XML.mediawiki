@@ -1,0 +1,104 @@
+RGG stands for "R GUI Generator" and is a definition of a xml-file made to wrap an R script, expose it's parameter in a graphical user interface (configuration dialog) and make it a such available as template. This work has been published in [http://www.biomedcentral.com/1471-2105/10/74 BMC].
+
+== Documentation ==
+Detailed information about the concept, description of the xml-tags and examples are available on the [http://rgg.r-forge.r-project.org/docs.html official rgg web-page].
+
+<br>
+== RGG for KNIME ==
+The RGG model was adapted to fit into KNIME and is stored in it's own [https://github.com/holgerbrandl/rgg git repository].
+
+=== Header ===
+The header is extracted by KNIME's template utilities. The ''cathegory'' allows to arrange the templates in a meaningful directory tree. The preview allows to see the user an example in the template selection tab of the nodes configuration dialog. 
+Some of the elements defined in the header can be referred to later in the actual rgg-xml by using the following key words:
+* name: ''$$$TEMPLATE_NAME$$$''
+* description: ''$$$TEMPLATE_DESC$$$'' 
+
+ ######################################################################################## 
+ # name: Bar Plot
+ # author: Holger Brandl
+ # category: basic/barplots
+ # preview: simplebarplot.png
+ 
+ Creates a barplot. This can be used to visualize zscores, CVs, etc.
+ 
+ ######
+
+
+=== Tags ===
+Most of the xml tags are described in the [http://rgg.r-forge.r-project.org/docs.html official rgg web-page]. However, to fit KNIME's default dialog components, there are a few special tags:
+ <panellistbox/>
+It's options are the the standard ones.
+
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Knime_panellistbox.png|align=center]]
+
+
+===Key words (column chooser) ===
+embedding one of the following keywords in the template allows referring to different content:
+{|cellspacing="0" border="1" cellpadding="7" align="center"
+! description
+! key word
+! deprecated (old) key word
+|-
+| all numeric table columns
+| ''$$$NUM_ATTRIBUTES$$$''
+|
+|-
+| all string table columns
+| ''$$$STR_ATTRIBUTES$$$''
+| ''$$$FACTORS$$$''
+|-
+| all table columns
+| ''$$$ALL_ATTRIBUTES$$$''
+| ''$$$PARNAMES$$$''
+|-
+| template name
+| ''$$$TEMPLATE_NAME$$$''
+|
+|-
+| template description
+| ''$$$TEMPLATE_DESC$$$''
+|
+|}
+
+
+=== Template example ===
+Bellow is a simple example of a R-template and the resulting configuration dialog. Once the template is written and referenced in the KNIME preferences of your KNIME installation (Preferences > KNIME > R-Scripting), the template is loaded when the Plot node is dragged from the node repository to the workbench.
+
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki-images/Rgg_r-template-example.png|align=center|frame]]<br>
+screenshot of a rgg template file partitioned with colored rectangles: red: rgg-tags, blue: configuration dialog, green: script
+
+<br>
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Rgg_r-template-example_template-tab.png|align=center|size="300px"]]<br>
+template tab of the R-plot node configuration dialog
+
+<br>
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Rgg_r-template-example_config-dialog.png|align=center|size=300px]]<br>
+Script Editor tab of the R-plot node configuration dialog
+
+<br>
+<br>
+
+==How to Develop a template?==
+The KNIME team host a server with [http://knime.org/example-workflows example workflows]. When connected in the group "99_Community" you can find R-Scripting, Python-Scripting or R-Scripting workflows. Downloading one of those gives you the bases to work through the instructions bellow.
+
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python-integration_example-workflow.png|frame|alig=center]]
+
+# open a workflow containing some example data
+# get the "Open in *" node from the node repository and and connect it with the node delivering the test data.
+# Execution of the "Open in *" node should open a console of the scripting language framework.
+# The data from the input table is stored as variable "kIn". Play around with it until you have a working version of the code performing the task you want.
+# Use and existing template and modify it to fit your task at hand (copy past the code in it and modify and add the xml tags for the interface.
+# Save the template somwhere in a text file and add the url to it in the ''KNIME Preferences > KNIME > * Scripting''. Don't forget to put a ";"after the last entry.
+# pull a new scripting node (plot or snippet) on the workbench and connect it for input.
+# Open the configuration dialog.
+# If the elements from the template are displayed correctly in the "script editor" tab, the xml was correct. Otherwise there will be an error message in the window.
+# Configure the inputs.
+# Execute the node.
+
+If the node throws error messages this is a way to localize the error:
+# Use an "Open in *" node with '''the same input as the plot/snippet node''
+# open the configuration dialog of the plot/snippet node
+# in the "script editor" tab click on the "Unlink from Template" button.
+# Now you should see pure script code (no xml) where all the xml-stuff has been replaced by the inputs from the dialog.
+# copy paste this code into the console started by the "Open In *" node and see if it executes.
+# Once sources of errors are detected, the "Edit Template" button can be used to modify and test further.
