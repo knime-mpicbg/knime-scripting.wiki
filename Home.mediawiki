@@ -70,7 +70,7 @@ To use '''Groovy''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Gr
  http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/Groovy/Groovy-templates.txt
 
 ===Creating Your own Templates===
-To write your own templates you need to understand the concept the of the RGG-XML. The documentation, example and a "How to..." you can find on the '''[https://github.com/knime-mpicbg/rgg/wiki RGG Project Wiki]'''.
+To write your own templates you need to understand the concept the of the RGG-XML. The documentation, example and a "How to..." you can find on the '''[https://github.com/knime-mpicbg/knime-scripting/wiki/RGG-XML RGG-page]'''.
 
 
 
