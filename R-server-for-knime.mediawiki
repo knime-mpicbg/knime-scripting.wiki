@@ -68,7 +68,7 @@ You can check if the Rserver is running by starting the "Activity Monitor" verif
 
 ==== Install packages required for R templates in Knime  ====
 
-see above: https://github.com/knime-mpicbg/knime-scripting/wiki/R-server-for-knime#Install_packages_required_for_R_templates_in_Knime
+[[R-server-for-knime#Install_packages_required_for_R_templates_in_Knime|see previous paragraph]]
 
 *close R<br>
 
