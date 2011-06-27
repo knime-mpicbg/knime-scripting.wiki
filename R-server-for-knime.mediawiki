@@ -22,7 +22,9 @@ install.packages('circular');
 install.packages('reshape');
 install.packages('drc');
 install.packages('ellipse');
-install.packages("IDPmisc")
+install.packages("IDPmisc");
+install.packages('caroline');
+install.packages('sm');
 </pre>
 
 == Setting up RServe for remote access under Mac OSX  ==
