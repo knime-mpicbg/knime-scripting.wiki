@@ -25,6 +25,7 @@ install.packages('ellipse');
 install.packages("IDPmisc");
 install.packages('caroline');
 install.packages('sm');
+install.packages('gplots');
 </pre>
 
 == Setting up RServe for remote access under Mac OSX  ==
