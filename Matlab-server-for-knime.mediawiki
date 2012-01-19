@@ -21,7 +21,7 @@ The latest binaries are also part of the repository, or you compile them yoursel
 
 ===... from the terminal===
 Matlab can also be started from the terminal. With the following line you can start MATLAB and the server at once.
- matlab -r "cd *mpicbg-matlab root*;srv=startserver('*mpicbg-matlab root*/bin');"
+ matlab -r "cd <<folder which contains matlab-server-1.X.jar>>;srv=startserver('.');"
 There is the possibility to start MATLAB in the headless mode, but this leads to erratic behaviour for the Matlab Plot Node and thus ist not recomended.
 
 This code above can be packed in a batch or shell-script to be evoqued at startup of the OS.
