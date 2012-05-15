@@ -86,4 +86,4 @@ The scripting nodes are released under the GNU General Public License, Version 3
 The MATLAB back-end, also called mpicbg-matlab, is Published under the [http://www.opensource.org/licenses/bsd-license.php BSD-License]. The user has to make absolutly sure to be confrom to the user licensce agreemen he has with Mathworks. Usually, to use the matlab nodes, a Network concurrent license for MATLAB is required for multiple people accessing it. 
 
 
-Feel welcome to contact us ([mailto:brandl@mpi-cbg.de Holger], [mailto:meyenhof@mpi-cbg.de Felix]) if you want to contribute to this project, have suggestions, found bugs, or want to tell us about your vision about how scripting languages might integrate into Knime<br>
+Feel welcome to contact us ([mailto:antje.janosch@mpi-cbg.de Antje]) if you want to contribute to this project, have suggestions, found bugs, or want to tell us about your vision about how scripting languages might integrate into Knime<br>
