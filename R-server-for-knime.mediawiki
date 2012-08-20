@@ -18,14 +18,10 @@ install.packages('lattice');
 install.packages('car');
 install.packages('alr3');
 install.packages('ggplot2');
-install.packages('circular');
 install.packages('reshape');
 install.packages('drc');
 install.packages('ellipse');
 install.packages("IDPmisc");
-install.packages('caroline');
-install.packages('sm');
-install.packages('gplots');
 </pre>
 
 == Setting up RServe for remote access under Mac OSX  ==
