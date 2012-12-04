@@ -8,11 +8,6 @@ install [http://www.python.org/ Python] on the machine. Then install the followi
 ==Installation==
 The latest stable mpicbg-python binaries are available [http://idisk-srv1.mpi-cbg.de/knime/scripting-backends/ here].
 
-
-Alternatively, if you have access to the SWENG repository you can find the package under:
- svn+ssh://subversion-srv3/tds/utils/mpicbg-python
-The latest binaries are also part of the repository, or you compile them yourself.
-
 <br>
 
 == Launching ==
