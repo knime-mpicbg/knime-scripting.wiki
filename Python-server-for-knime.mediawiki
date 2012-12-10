@@ -1,5 +1,5 @@
 ==Preparation==
-install [http://www.python.org/ Python] on the machine. Then install the following packages packages:
+install [http://www.python.org/ Python] on the machine. Then install the following packages:
 * [http://www.scipy.org/ scipy and numpy]
 * [http://matplotlib.sourceforge.net/ matplotlib]
 
@@ -12,10 +12,10 @@ The latest stable mpicbg-python binaries are available [http://idisk-srv1.mpi-cb
 
 == Launching ==
 
-To start the python server, use the command
-<pre>/etc/init.d/pyserver start </pre>
+To start the python server, in a shell window navigate to the the pyserver folder and use the command
+<pre>./pyserver.sh start </pre>
 To stop the python server, use the command
-<pre>/etc/init.d/pyserver stop </pre>
+<pre>./pyserver.sh stop </pre>
 <br>
 
 ==Debugging==
