@@ -20,7 +20,7 @@ The [http://www.r-project.org/ R] integration uses [http://rosuda.org/Rserve/ Rs
 
 
 === Python ===
-The [http://www.python.org/ Python]  integration runs with a local Python installation. But be ware of the necessary modules:
+The [http://www.python.org/ Python]  integration runs with a local Python installation. But be aware of the necessary modules:
 *scipy 
 *numpy 
 *matplotlib
