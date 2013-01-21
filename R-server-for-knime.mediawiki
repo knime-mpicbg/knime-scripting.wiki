@@ -4,7 +4,7 @@ The R-server allows to other software to execute R-code, for example to produce 
 
 '''Use version 0.6-3!''' 
 
-<br> To do so, you need to install R on you machine. As this requires administrator privileges, you need to file a trouble ticket to the computer department. To prepare R for the interaction with Knime you open it via /Applications/R.app. Next, you need to execute the following snippet in the R-shell (terminal window). 
+<br> You need to install R on you machine. Next, to prepare R for the interaction with Knime you open the application via /Applications/R.app. Next, you need to execute the following snippet in the R-shell (terminal window). 
 <pre>install.packages("Rserve"); # this will install a required package. You need to execute this just once. 
 library(Rserve); Rserve(args='--vanilla'); # This will make R to listen for requests from Knime. This needs to be done after you've shut down you computer.
 </pre> 
