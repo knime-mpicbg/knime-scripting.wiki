@@ -102,3 +102,15 @@ If the node throws error messages this is a way to localize the error:
 # Now you should see pure script code (no xml) where all the xml-stuff has been replaced by the inputs from the dialog.
 # copy paste this code into the console started by the "Open In *" node and see if it executes.
 # Once sources of errors are detected, the "Edit Template" button can be used to modify and test further.
+
+If the configuration of the node throws error after loading/editing a template:
+ ERROR! The given template is not a valid rgg-xml document
+ or
+ Invalid settings: java.lang.NullPointException
+# Then your RGG code has bugs! Check these things:
+# Typos! <.../> or <hbox>...</hbox> correct? use any program that does syntax high-lighting
+# The best way of trouble shooting is to take an old/working template and copy/paste step-by-step the new RGG-code and find out where it fails
+# Some special characters are forbidden in RGG, even in commented code(#)! e.g.:
+ <,>,&
+These characters are ok to use:
+ -,+,=,_,(,),[,],?,!,",',.,,,;,:,$,/,\ ...and all other numbers and letters (both character lists are not complete!)
