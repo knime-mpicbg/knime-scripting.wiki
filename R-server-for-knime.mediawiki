@@ -27,7 +27,7 @@ install.packages("IDPmisc");
 == Setting up RServe for remote access under Mac OSX  ==
 [[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Launch_r-server_at_startup.png]] 
 
-To allow remote connections, you need to create a file (if it does not exist) /etc/Rserve.conf containing the following lines: 
+To allow remote connections, you need to create a file (if it does not exist) /etc/Rserv.conf containing the following lines: 
 
  remote enable
  auth disable
