@@ -62,7 +62,7 @@ Like in the previous paragraph a small R-script to launch the server is quite us
  library(Rserve)
  Rserve(args="--vanilla")
 
-And to allow remote connections, you need to create a file (if it does not exist) ''/etc/Rserv.conf'' containing the following lines:
+Then we need to allow remote connections by creating (if it does not exist) ''/etc/Rserv.conf'' with the following content:
 
  remote enable
  auth disable
