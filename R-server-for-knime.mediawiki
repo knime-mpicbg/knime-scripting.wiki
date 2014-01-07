@@ -24,7 +24,7 @@ install.packages('ellipse');
 install.packages("IDPmisc");
 </pre>
 
-== Setting up RServe for remote access in Mac OSX  ==
+== Setting up the R-Server for remote access in Mac OSX  ==
 [[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Launch_r-server_at_startup.png]] 
 
 To allow remote connections, you need to create a file (if it does not exist) /etc/Rserv.conf containing the following lines: 
@@ -49,8 +49,8 @@ You can check if the Rserver is running by starting the "Activity Monitor" verif
 
 <br>
 
-== Setting up RServe for remote access in Linux (CentOS)  ==
-The R frame work was installed according to the instructions on [http://stackoverflow.com/questions/9468164/problems-installing-r-on-linux-centos-6-2 stackoverflow]:
+== Setting up the R-Server for remote access in Linux (CentOS)  ==
+The R frame work can be installed according to the instructions on [http://stackoverflow.com/questions/9468164/problems-installing-r-on-linux-centos-6-2 stackoverflow]:
 
  rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
  yum install R
@@ -93,7 +93,7 @@ To control the server via the service utility, which becomes handy if you need t
 This allows us to control the server with the command
  service rserve [start|stop]
 
-... and to check if the server is running:
+Then you might want to check if the server is running or not:
  ps -e | grep Rserve
 
 <br>
