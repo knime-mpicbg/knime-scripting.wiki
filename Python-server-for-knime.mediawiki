@@ -7,15 +7,17 @@ install [http://www.python.org/ Python] on the machine. Then install the followi
 
 ==Installation==
 The latest stable mpicbg-python binaries are available [http://idisk-srv1.mpi-cbg.de/knime/scripting-backends/ here].
+Unpack the zip-file at the location of your choice.
 
 <br>
 
 == Launching ==
+The path variables in the script need to be according the situation on the machine. Use any editor to change the path to the pyserver folder in the pyserver.sh.
+To start the python server, use the command line, change directory to the the pyserver folder and use the command
+<pre>./pyserver.sh</pre>
+The port number can be passed as an option to the script.
+<pre>./pyserver.sh 1199 </pre>
 
-To start the python server, in a shell window navigate to the the pyserver folder and use the command
-<pre>./pyserver.sh start </pre>
-To stop the python server, use the command
-<pre>./pyserver.sh stop </pre>
 <br>
 
 ==Debugging==
