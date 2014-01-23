@@ -1,5 +1,7 @@
 ==Preparation==
-install Matlab on the machine. '''Make sure the installation has all the necessairy toolboxes available'''. If multiple users access the web-server, matlab has to run under a "Netwrok concurrent license" (floating license).
+install Matlab on the machine. The '''Statistics Toolbox is required''' to run the nodes!<br>
+Make sure the installation has all the further toolboxes available you need to run your scripts.<br>
+If multiple users access the web-server, matlab has to run under a "Netwrok concurrent license" (floating license).
 
 <br>
 
