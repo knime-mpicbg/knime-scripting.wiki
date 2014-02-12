@@ -20,11 +20,17 @@ The [http://www.r-project.org/ R] integration uses [http://rosuda.org/Rserve/ Rs
 
 
 === Python ===
-The [http://www.python.org/ Python]  integration runs with a local Python installation. But be aware of the necessary modules:
+The [http://www.python.org/ Python] integration supports Python 2.x (recommended version 2.7).
+It runs either with a local Python installation or with centralized python server (see below). 
+<br>
+Be aware of the necessary modules:
 *scipy 
 *numpy 
 *matplotlib
 *ordereddict (for python version < 2.7)
+
+[https://github.com/knime-mpicbg/knime-scripting/wiki/local-Python How to set the preferences with a local python installation]
+
 To have a centralized and easy to maintain solution, there is the [https://github.com/knime-mpicbg/knime-scripting/wiki/Python-server-for-knime mpicbg-python] that can serve as an alternative back-end on a remote server. You can find a detailed description on how setup the backend [https://github.com/knime-mpicbg/knime-scripting/wiki/Python-server-for-knime here].
 
 === Groovy ===
