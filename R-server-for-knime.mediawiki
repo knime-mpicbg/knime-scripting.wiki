@@ -22,6 +22,7 @@ install.packages('reshape');
 install.packages('drc');
 install.packages('ellipse');
 install.packages("IDPmisc");
+install.packages("NCBI2R");
 </pre>
 
 == Setting up the R-Server for remote access in Mac OSX  ==
