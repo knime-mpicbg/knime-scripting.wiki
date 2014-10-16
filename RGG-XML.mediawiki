@@ -112,5 +112,6 @@ If the configuration of the node throws error after loading/editing a template:
 # The best way of trouble shooting is to take an old/working template and copy/paste step-by-step the new RGG-code and find out where it fails
 # Some special characters are forbidden in RGG, even in commented code(#)! e.g.:
  <,>,&
+# Check that quotation is correct: " is ok, ” doesn't work (SmartQuotes substitution by TextEdit/MAC)
 These characters are ok to use:
  -,+,=,_,(,),[,],?,!,",',.,,,;,:,$,/,\ ...and all other numbers and letters (both character lists are not complete!)
