@@ -13,14 +13,12 @@ Some of the elements defined in the header can be referred to later in the actua
 * name: ''$$$TEMPLATE_NAME$$$''
 * description: ''$$$TEMPLATE_DESC$$$'' 
 
- ######################################################################################## 
+ ########################################################################################
  # name: Bar Plot
  # author: Holger Brandl
  # category: basic/barplots
  # preview: simplebarplot.png
- 
- Creates a barplot. This can be used to visualize zscores, CVs, etc.
- 
+ Creates a barplot. This can be used to visualize zscores, CVs, etc.<br>
  ######
 
 
