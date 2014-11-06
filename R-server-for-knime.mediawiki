@@ -14,8 +14,6 @@ In most cases the solution with the tds-rserver should be sufficient. Consider t
 
 To prepare your Rserve for all the tds-template, run the following script once, to install all required packages. For sure scripts can install missing packages also directly from your R-scripts<br> 
 <pre>install.packages('corrgram');
-install.packages('lattice');
-install.packages('car');
 install.packages('alr3');
 install.packages('ggplot2');
 install.packages('reshape');
@@ -24,7 +22,6 @@ install.packages('ellipse');
 install.packages("IDPmisc");
 install.packages("NCBI2R");
 install.packages("pROC");
-install.packages("plyr");
 </pre>
 
 == Setting up the R-Server for remote access in Mac OSX  ==
