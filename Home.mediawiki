@@ -70,7 +70,7 @@ To use '''MATLAB''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Ma
 
 To use '''Groovy''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Groovy Scriping'' the following links in their respective field 
 
- https://github.com/knime-mpicbg/scripting-templates/blob/master/knime-scripting-templates/Groovy/Groovy-templates.txt
+ https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/Groovy/Groovy-templates.txt
 
 ===Creating Your own Templates===
 To write your own templates you need to understand the concept the of the RGG-XML. The documentation, example and a "How to..." you can find on the '''[https://github.com/knime-mpicbg/knime-scripting/wiki/RGG-XML RGG-page]'''.
