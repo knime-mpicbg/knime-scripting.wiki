@@ -43,9 +43,7 @@ The [http://www.mathworks.com/ MATLAB] integration uses [[Matlab server for knim
 <br>
 
 == Scripting Templates ==
-Our scripting framework is based on a template repository that contains rgg-templates along with description, categorization and optional previews (see screenshot). In contrast to similar products like RevoDeployR we've chosen a more simple but what we think more easy-to-use approach to deploy template collections. Templates are stored in plain text files that are supposed to follow a simple 3-fold header-description-templatecode schema. The desired template repository can be specified in the Knime preferences (iIndependenlty for each scripting language of course). By default the nodes link to template-files that focus on visualizations and processing-snippets used for HCS screening (Example: R plots, Example: R snippets). These templates supplement the HCS Tools. It is possible to hook in several template repository files at once by separating the URLS by semicolon: 
-
- file:////Users/brandl/some-templates.txt;http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/R/figure-templates.txt
+Our scripting framework is based on a template repository that contains rgg-templates along with description, categorization and optional previews (see screenshot). In contrast to similar products like RevoDeployR we've chosen a more simple but what we think more easy-to-use approach to deploy template collections. Templates are stored in plain text files that are supposed to follow a simple 3-fold header-description-templatecode schema. The desired template repository can be specified in the Knime preferences (iIndependenlty for each scripting language of course). By default the nodes link to template-files that focus on visualizations and processing-snippets used for HCS screening (Example: R plots, Example: R snippets). These templates supplement the HCS Tools. It is possible to hook in several template repository files at once.
 
 <br>
 
@@ -57,23 +55,22 @@ You can explore the current set of figure templates by visiting our  '''[http://
 
 Here there are a couple of example templates.<br> To use '''R''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; R Scriping'' the following links in their respective field 
 
- http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/R/figure-templates.txt
- http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/R/openinr-templates.txt
- http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/R/snippet-templates.txt
+ https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/R/figure-templates.txt
+ https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/R/snippet-templates.txt
 
 To use '''Python''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Python Scriping'' the following links in their respective field 
 
- http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/Python/figure-templates.txt
- http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/Python/script-templates.txt
+ https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/Python/figure-templates.txt
+ https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/Python/script-templates.txt
 
 To use '''MATLAB''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Matlab Scriping'' the following links in their respective field 
 
- http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/Matlab/figure-templates.txt
- http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/Matlab/script-templates.txt
+ https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/Matlab/figure-templates.txt
+ https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/Matlab/script-templates.txt
 
 To use '''Groovy''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Groovy Scriping'' the following links in their respective field 
 
- http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/Groovy/Groovy-templates.txt
+ https://github.com/knime-mpicbg/scripting-templates/blob/master/knime-scripting-templates/Groovy/Groovy-templates.txt
 
 ===Creating Your own Templates===
 To write your own templates you need to understand the concept the of the RGG-XML. The documentation, example and a "How to..." you can find on the '''[https://github.com/knime-mpicbg/knime-scripting/wiki/RGG-XML RGG-page]'''.
