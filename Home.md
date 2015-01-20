@@ -51,7 +51,9 @@ Our scripting framework is based on a template repository that contains rgg-temp
 
 <br>
 ===Public Template Repository of the MPI-CBG===
-You can explore the current set of figure templates by visiting our  '''[http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/figure-template-gallery.html graph and plot gallery]''' or the '''[http://idisk-srv1.mpi-cbg.de/knime/scripting-templates_public/script-template-gallery.html scripts gallery]'''
+You can explore the current set of figure templates:
+
+* [R plots](https://idisk.mpi-cbg.de/knime/scripting-gallery/R/R-plots.html)
 
 Here there are a couple of example templates.<br> To use '''R''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; R Scriping'' the following links in their respective field 
 
