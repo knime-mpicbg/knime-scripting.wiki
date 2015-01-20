@@ -56,10 +56,11 @@ You can explore the current set of figure templates and snippets:
 * [https://idisk.mpi-cbg.de/knime/scripting-gallery/R/R-plots.html R plots]
 * [https://idisk.mpi-cbg.de/knime/scripting-gallery/Python/Python-plots.html Python plots]
 * [https://idisk.mpi-cbg.de/knime/scripting-gallery/Matlab/Matlab-plots.html Matlab plots]
-
+<br>
 * [https://idisk.mpi-cbg.de/knime/scripting-gallery/R/R-snippets.html R snippets]
 * [https://idisk.mpi-cbg.de/knime/scripting-gallery/Python/Python-snippets.html Python snippets]
 * [https://idisk.mpi-cbg.de/knime/scripting-gallery/Matlab/Matlab-snippets.html Matlab snippets]
+* [https://idisk.mpi-cbg.de/knime/scripting-gallery/Groovy/Groovy-snippets.html Groovy snippets]
 
 Here there are a couple of example templates.<br> To use '''R''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; R Scriping'' the following links in their respective field 
 
