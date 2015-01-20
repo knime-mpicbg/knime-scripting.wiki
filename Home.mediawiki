@@ -54,6 +54,8 @@ Our scripting framework is based on a template repository that contains rgg-temp
 You can explore the current set of figure templates:
 
 * [https://idisk.mpi-cbg.de/knime/scripting-gallery/R/R-plots.html R plots]
+* [https://idisk.mpi-cbg.de/knime/scripting-gallery/Python/Python-plots.html Python plots]
+* [https://idisk.mpi-cbg.de/knime/scripting-gallery/Matlab/Matlab-plots.html Matlab plots]
 
 Here there are a couple of example templates.<br> To use '''R''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; R Scriping'' the following links in their respective field 
 
