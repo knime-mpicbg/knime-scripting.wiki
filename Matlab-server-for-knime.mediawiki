@@ -1,3 +1,6 @@
+==Deprecated since 24.02.2015!==
+the versions 2.02 and 2.0.3 for the KNIME version 2.10 and 2.11 don't use the server anymore. So there is no middleware needed anymore. Instead the nodes control the local MATLAB installation remotely when a node needs it.
+
 ==Preparation==
 install Matlab on the machine. The '''Statistics Toolbox is required''' to run the nodes!<br>
 Make sure the installation has all the further toolboxes available you need to run your scripts.<br>
