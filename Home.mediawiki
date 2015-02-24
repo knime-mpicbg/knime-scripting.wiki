@@ -38,6 +38,9 @@ To have a centralized and easy to maintain solution, there is the [https://githu
 
 
 === MATLAB ===
+since the release [https://github.com/knime-mpicbg/knime-scripting/releases/tag/v2.0.3_knime2.11| 2.0.3] the MATLAB scripting integrations needs a MATLAB installation on the local machine. On the other hand there is no more middleware nor additional configuration needed.
+
+==== KNIME 2.9 and older ====
 The [http://www.mathworks.com/ MATLAB] integration uses [[Matlab server for knime|mpicbg-matlab]] as a backend to communicate with your local MATLAB installation or one on a remote server. You can find a detailed description on how setup the backend [[Matlab server for knime|here]].
 
 <br>
