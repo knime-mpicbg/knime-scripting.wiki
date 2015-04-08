@@ -3,7 +3,7 @@ There are two options:
 * install R-server on local computer (local R-server)
 * install R-server on another computer in the network (remote R-server)
 
-== How to setup a local R-Server  ==<br/>
+== How to setup a local R-Server  ==
 * download R and install it on your computer
 * start R and install the '''Rserve package''' (or that within the command line R-shell)
 ** copy & paste this line in to R and execute
@@ -18,7 +18,7 @@ There are two options:
 ** if Rserve hangs, kill the process and start Rserve again 
 <br/>
 
-== How to setup a remote R-Server?<br> ==
+== How to setup a remote R-Server? ==
 * install R on a computer accessable in your network
 * start R and install the '''Rserve package''' (see above)
 <br/>
@@ -48,7 +48,6 @@ You can check if the Rserver is running by starting the "Activity Monitor" verif
 <br>
 
 === Setting up the remote R-Server in Windows ===
-<br>
 Generally it is not recommended to setup an R-server under Windows (see [https://rforge.net/Rserve/doc.html here], section Installation->Windows)! It also looks like setting up the configuration file is tricky. However...
 * start the R-server by copy & pasting this line into R and execute
 <pre>library(Rserve); Rserve(args = "--vanilla --RS-enable-remote");</pre> 
@@ -63,7 +62,6 @@ The R frame work can be installed according to the instructions on [http://stack
  yum install R
 
 <br>
-
 Like in the previous paragraph a small R-script to launch the server is quite useful. So we create the script ''/root/Run_Rserve.R'' containing the following lines:
 
  library(Rserve)
@@ -77,7 +75,6 @@ Then we need to allow remote connections by creating (if it does not exist) ''/e
  maxinbuf 500000
 
 <br>
-
 To control the server via the service utility, which becomes handy if you need to restart the server manually, we create the script ''/etc/init.d/reserve'':
 ```
  #!/bin/sh
@@ -104,7 +101,6 @@ Then you might want to check if the server is running or not:
  ps -e | grep Rserve
 
 <br>
-
 Finally there is a straight forward way to have Rserve started during the boot sequence of the machine is to modify ''/etc.rc.d/rc.local'' and add the line
  service rserve start
 
