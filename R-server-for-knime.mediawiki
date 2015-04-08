@@ -1,7 +1,7 @@
 The R-server allows to other software to execute R-code, for example to produce plots. In particular there is KNIME that makes extensive use of R-plots.<br/>
 There are two options:
-* install R-server on local computer (local R-server)
-* install R-server on another computer in the network (remote R-server)
+# install R-server on local computer (local R-server)
+# install R-server on another computer in the network (remote R-server)
 
 == How to setup a local R-Server  ==
 * download R and install it on your computer
