@@ -24,7 +24,6 @@ There are two options:
 <br/>
 
 === Setting up the remote R-Server in Mac OSX ===
-<br>
 To allow remote connections, you need to create a configuration file (if it does not exist)
 Create a file in /etc/Rserv.conf  containing the following lines using a text editor: 
 
@@ -115,6 +114,8 @@ Finally there is a straight forward way to have Rserve started during the boot s
 Go to  ''KNIME &gt; Preferences &gt; KNIME &gt; R-Scriping'' to tell KNIME who to talk to.
  host: localhost (or IP or DNS of computer running the remote R-server)
  port: 6311
+* to check the connection drag and drop a R Snippet node and connect to some data
+* just execute (no configuration needed) and if successful the R-server connection is working
 
 <br>
 == Install packages required for R templates in Knime  ===
