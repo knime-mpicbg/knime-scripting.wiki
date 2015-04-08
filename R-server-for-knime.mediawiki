@@ -1,55 +1,63 @@
-The R-server allows to other software to execute R-code, for example to produce plots. In particular there is KNIME that makes extensive use of R-plots.<br> If you have a network connection from where you can reach a machine running an R-Server jump to the paragraph "Connecting".<br> 
+The R-server allows to other software to execute R-code, for example to produce plots. In particular there is KNIME that makes extensive use of R-plots.<br/>
+There are two options:
+* install R-server on local computer (local R-server)
+* install R-server on another computer in the network (remote R-server)
 
-== How to setup an R-Server locally in Mac OSX?<br>  ==
+== How to setup a local R-Server  ==<br/>
+* download R and install it on your computer
+* start R and install the '''Rserve package''' (or that within the command line R-shell)
+** copy & paste this line in to R and execute
+** this will install the required package. You need to execute this just once.
+<pre>install.packages("Rserve");</pre>
+* start the R-server
+** copy & paste this line in to R and execute
+** this will make R to listen for requests from Knime. You need to do this is if no Rserve process is running (e.g. after restart of the computer).
+<pre>library(Rserve); Rserve(args='--vanilla');</pre> 
+* check if '''Rserve''' process is running via Activity Monitor (MAC) or Task Manager (Windows)
+** make sure only one process is running
+** if Rserve hangs, kill the process and start Rserve again 
+<br/>
 
-'''Use version 0.6-3!''' 
+== How to setup a remote R-Server?<br> ==
+* install R on a computer accessable in your network
+* start R and install the '''Rserve package''' (see above)
+<br/>
 
-<br> You need to install R on you machine. Next, to prepare R for the interaction with Knime you open the application via /Applications/R.app. Next, you need to execute the following snippet in the R-shell (terminal window). 
-<pre>install.packages("Rserve"); # this will install a required package. You need to execute this just once. 
-library(Rserve); Rserve(args='--vanilla'); # This will make R to listen for requests from Knime. This needs to be done after you've shut down you computer.
-</pre> 
-In most cases the solution with the tds-rserver should be sufficient. Consider the second option just if you would like to do rapid workflow-prototyping in R or would like to work from a location without access to the institute network.<br> 
-
-<br> 
-
-To prepare your Rserve for all the tds-template, run the following script once, to install all required packages. For sure scripts can install missing packages also directly from your R-scripts<br> 
-<pre>install.packages('corrgram');
-install.packages('alr3');
-install.packages('ggplot2');
-install.packages('reshape');
-install.packages('drc');
-install.packages('ellipse');
-install.packages("IDPmisc");
-install.packages("NCBI2R");
-install.packages("pROC");
-</pre>
-
-== Setting up the R-Server for remote access in Mac OSX  ==
-[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Launch_r-server_at_startup.png]] 
-
-To allow remote connections, you need to create a file (if it does not exist) /etc/Rserv.conf containing the following lines: 
+=== Setting up the remote R-Server in Mac OSX ===
+<br>
+To allow remote connections, you need to create a configuration file (if it does not exist)
+Create a file in /etc/Rserv.conf  containing the following lines using a text editor: 
 
  remote enable
  auth disable
  fileio enable
  maxinbuf 500000
 
-If you don't want the server to start automatically when your computer starts, just create a r-script (ex. launch_R-server.R) containing: 
+If you want the server to be started automatically when the remote computer starts, just create a r-script (e.g. launch_R-server.R) containing: 
 
  library(Rserve)
  Rserve(args="--vanilla")
 
-Then we need A small shell-script to execute the r-script (ex. launch_R-server.sh. Also make sure that the default Application for the sh-extension is the Terminal): 
+Then you need a small shell-script to execute the r-script (e.g. launch_R-server.sh. Also make sure that the default Application for the sh-extension is the Terminal): 
 
  R CMD BATCH [path to your r-script]
 
 Finally we tell the OS to execute the script at startup (see the box on the right hand side).
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Launch_r-server_at_startup.png]] 
 
-You can check if the Rserver is running by starting the "Activity Monitor" verifying if ther is a process called '''Rserve-bin.so'''.
+You can check if the Rserver is running by starting the "Activity Monitor" verifying if there is a process called '''Rserve'''.
+<br>
+
+=== Setting up the remote R-Server in Windows ===
+<br>
+Generally it is not recommended to setup an R-server under Windows (see [https://rforge.net/Rserve/doc.html here], section Installation->Windows)! It also looks like setting up the configuration file is tricky. However...
+* start the R-server by copy & pasting this line into R and execute
+<pre>library(Rserve); Rserve(args = "--vanilla --RS-enable-remote");</pre> 
+* check if '''Rserve''' process is running via Task Manager (Windows)
 
 <br>
 
-== Setting up the R-Server for remote access in Linux (CentOS)  ==
+=== Setting up the remote R-Server in Linux (CentOS) ===
 The R frame work can be installed according to the instructions on [http://stackoverflow.com/questions/9468164/problems-installing-r-on-linux-centos-6-2 stackoverflow]:
 
  rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
@@ -101,40 +109,25 @@ Then you might want to check if the server is running or not:
 Finally there is a straight forward way to have Rserve started during the boot sequence of the machine is to modify ''/etc.rc.d/rc.local'' and add the line
  service rserve start
 
-
-
-<br>
-== How to setup an R-Server locally under Windows(XP)<br>  ==
-
-==== '''Install R'''  ====
-
-*download the latest R for Windows ([http://cran.r-project.org/bin/windows/base cran.r-project.org/bin/windows/base/])
-
-*follow the installation instructions
-
-==== Install package "Rserve"  ====
-
-*open you R Application and execute the following command (you might be asked to select a mirror for downloading the package)<br>
-
-:<pre>install.packages("Rserve")</pre>
-
-==== Install packages required for R templates in Knime  ====
-
-[[R-server-for-knime#Install_packages_required_for_R_templates_in_Knime|see previous paragraph]]
-
-*close R<br>
-
-==== Remaining configuration<br> ====
-
-*browse for R.dll in your R programm folder (C:\Program Files\R\R xx.x.x\) - might be located in R xx.x.x\bin\i386\ 
-*create Rserv.cfg (see above) 
-*copy the file Rserve.exe to this location (can be found in R xx.x.x\library\Rserve\)<br>
-*to be continued...
-
 <br>
 
-
-==Connecting==
-Go to  ''KNIME &gt; Preferences &gt; KNIME &gt; R Scriping'' to tell KNIME who to talk to.
- host: localhost (or whatever IP or DNS of the machine you've installed the back-end on)
+== How to set up connection to KNIME ==
+Go to  ''KNIME &gt; Preferences &gt; KNIME &gt; R-Scriping'' to tell KNIME who to talk to.
+ host: localhost (or IP or DNS of computer running the remote R-server)
  port: 6311
+
+<br>
+== Install packages required for R templates in Knime  ===
+
+To prepare your R-server for all the tds-templates, run the following lines once in R, to install all required packages. For sure scripts can install missing packages also directly from your R-scripts.
+<br> 
+<pre>install.packages('corrgram');
+install.packages('alr3');
+install.packages('ggplot2');
+install.packages('reshape');
+install.packages('drc');
+install.packages('ellipse');
+install.packages("IDPmisc");
+install.packages("NCBI2R");
+install.packages("pROC");
+</pre>
