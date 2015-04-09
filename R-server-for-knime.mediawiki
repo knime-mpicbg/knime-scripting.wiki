@@ -116,14 +116,15 @@ Go to  ''KNIME &gt; Preferences &gt; KNIME &gt; R-Scriping'' to tell KNIME who t
 <br>
 == Install packages required for R templates in Knime ==
 
-To prepare your R-server for all the tds-templates, run the following lines once in R, to install all required packages. For sure scripts can install missing packages also directly from your R-scripts.
+To prepare your R-server for all the tds-templates, you need to install additional packages. For sure scripts can install missing packages also directly from your R-scripts.
 <br>
-The link to the templates are these:<br>
-[R-plot https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/R/figure-templates.txt]:
+These are the links to the templates and might need to be entered into the KNIME preferences:<br>
+[https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/R/figure-templates.txt R-plot]:
 <pre>https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/R/figure-templates.txt</pre>
-[Snippet https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/R/snippet-templates.txt]:
+[https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/R/snippet-templates.txt Snippet]:
 <pre>https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/R/snippet-templates.txt</pre>
 
+To install all required packages, run the following lines once in R. 
 <pre>install.packages('corrgram');
 install.packages('alr3');
 install.packages('ggplot2');
