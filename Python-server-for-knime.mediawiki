@@ -10,12 +10,12 @@ There are two options:
 * check by running in the command line (Mac: Terminal; Windows: Command Prompt):
 <pre>python --version</pre>
 * set up the connection to KNIME by following instructions {How to set up connection to KNIME} below.
-* alternatively, install [http://www.python.org/ Python] (2.x) and the packages listed [[Install packages required for Python templates in Knim|below]]. 
+* alternatively, install [http://www.python.org/ Python] (2.x) and the packages listed [[Install packages required for Python templates in Knime|below]]. 
 <br>
 
 == How to setup a remote Python-Server? ==
 * install [https://store.continuum.io/cshop/anaconda/ Anaconda] (or [http://www.python.org/ Python] 2.x) on a computer accessible in your network
- * if necessary (Python 2.x) install packages listed [[Install packages required for Python templates in Knim|below]. 
+ * if necessary (Python 2.x) install packages listed [[Install packages required for Python templates in Knime|below]. 
 
 === Setting up the remote Python-Server in Mac OSX or Linux ===
 * download the latest stable mpicbg-python [http://idisk-srv1.mpi-cbg.de/knime/scripting-backends/ binaries] from here and unpack the zip-file at the location of your choice. 
