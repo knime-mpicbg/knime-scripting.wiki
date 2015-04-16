@@ -1,30 +1,56 @@
-==Preparation==
-install [http://www.python.org/ Python] on the machine. Then install the following packages:
+The Python installation allows other software to execute Python code, for example to produce plots. In particular there is KNIME that makes extensive use of Python plots.<br/>
+There are two options: 
+# install Python on local computer (local Python installation)
+# install Python on another computer in the network (remote Python server)
+
+== How to setup a local Python installation ==
+* we highly recommend to use the Anaconda Python distribution
+* download [https://store.continuum.io/cshop/anaconda/ Anaconda] and install it on your computer
+* start the Anaconda Launcher and make sure you have a Python 2.x version installed
+* check by running in the command line (Mac: Terminal; Windows: Command Prompt):
+<pre>python --version</pre>
+* set up the connection to KNIME by following instructions {How to set up connection to KNIME} below.
+* alternatively, install [http://www.python.org/ Python] (2.x) and the packages listed [[Install packages required for Python templates in Knim|below]]. 
+<br>
+
+== How to setup a remote Python-Server? ==
+* install [https://store.continuum.io/cshop/anaconda/ Anaconda] (or [http://www.python.org/ Python] 2.x) on a computer accessible in your network
+ * if necessary (Python 2.x) install packages listed [[Install packages required for Python templates in Knim|below]. 
+
+=== Setting up the remote Python-Server in Mac OSX or Linux ===
+* download the latest stable mpicbg-python [http://idisk-srv1.mpi-cbg.de/knime/scripting-backends/ binaries] from here and unpack the zip-file at the location of your choice. 
+* use any editor to change your chosen path to the pyserver folder in the pyserver.sh.
+* use the command line to start the python server:
+<pre>./pyserver.sh</pre>
+
+The port number can be passed as an option to the script. 
+<pre>./pyserver.sh 1199</pre> 
+<br>
+
+=== Setting up the remote Python-Server in Windows ===
+It is not supported for now to setup a Python-server under Windows. Hopefully this will come soon in the future… 
+<br>
+
+== How to set up connection to KNIME ==
+Go to  ''KNIME &gt; Preferences &gt; KNIME &gt; Python Scripting'', to tell KNIME who to talk to.
+ host: localhost (or whatever IP or DNS of computer running the remote Python-server)
+ port: 1198
+* to check the connection drag and drop a Python Snippet node and connect to some data
+* just execute (no configuration needed) and if successful the Python-server connection is working
+
+== Install packages required for Python templates in Knime ==
+The Anaconda Python distribution comes already with a number of useful and necessary packages, like NumPy, SciPy, Matplotlib, …  We recommend using the Anaconda distribution because you do not have to take care about installing necessary packages. 
+<br>
+However one could also use any Python 2.x installation. To prepare your Python installation for all the tds-templates, you need to install the additional packages listed below.
+<br>
+These are the links to the templates and might need to be entered into the KNIME preferences:
+Python-plot: 
+<pre>https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/Python/figure-templates.txt</pre>
+Python-snippet: 
+<pre>https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/Python/snippet-templates.txt</pre>
+<br>
+To use all templates install these packages in your Python installation. 
 * [http://www.scipy.org/ scipy and numpy]
 * [http://matplotlib.sourceforge.net/ matplotlib]
-
+* ordereddict (for some python versions) 
 <br>
-
-==Installation==
-The latest stable mpicbg-python binaries are available [http://idisk-srv1.mpi-cbg.de/knime/scripting-backends/ here].
-Unpack the zip-file at the location of your choice.
-
-<br>
-
-== Launching ==
-The path variables in the script need to be according the situation on the machine. Use any editor to change the path to the pyserver folder in the pyserver.sh.
-To start the python server, use the command line, change directory to the the pyserver folder and use the command
-<pre>./pyserver.sh</pre>
-The port number can be passed as an option to the script.
-<pre>./pyserver.sh 1199 </pre>
-
-<br>
-
-==Debugging==
-
-<br>
-
-==Connecting==
-Go to  ''KNIME &gt; Preferences &gt; KNIME &gt; Python Scriping'', to tell KNIME who to talk to.
- host: localhost (or whatever IP or DNS of the machine you installed the back-end on)
- port: 1198
