@@ -10,7 +10,7 @@ There are two options:
 * check by running in the command line (Mac: Terminal; Windows: Command Prompt):
 <pre>python --version</pre>
 * set up the connection to KNIME by following instructions {How to set up connection to KNIME} below.
-* alternatively, install [http://www.python.org/ Python] (2.x) and the packages listed [[Python server for knime#Install packages required for Python templates in Knime|below]]. 
+* alternatively, install [http://www.python.org/ Python] (2.x) and the packages listed [below](#Install packages required for Python templates in Knime). 
 <br>
 
 == How to setup a remote Python-Server? ==
