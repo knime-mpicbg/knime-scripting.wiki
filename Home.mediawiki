@@ -20,7 +20,7 @@ The [http://www.r-project.org/ R] integration uses [http://rosuda.org/Rserve/ Rs
 
 === Python ===
 The [http://www.python.org/ Python] integration supports Python 2.x (recommended version 2.7).
-It runs either with a local Python installation or on a remote python server. Follow the descripting on how to setup the [[Python server for knime|Python installation]].
+It runs either with a local Python installation or on a remote python server. Follow the description on how to setup the [[Python server for knime|Python installation]].
 
 === Groovy ===
 [http://groovy.codehaus.org/ Groovy] is the dynamic version of Java. It can run locally and uses the same JVM as KNIME itself. In other words it does not need an additional back-end, the nodes alone do the trick.
