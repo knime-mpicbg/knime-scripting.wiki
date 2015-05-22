@@ -99,7 +99,7 @@ If you want to mention our institution use this:
   Max Planck Institute of Molecular Cell Biology and Genetics (MPI-CBG)
 
 We have published a [http://link.springer.com/protocol/10.1007%2F978-1-62703-311-4_8# book chapter] on open source software tools for high-content screening, where we introduced the Scripting Integration and HCS-Tools for KNIME. Feel free to add this as a citation. Here is the citation in BibTeX format:
-
+<code>
   @incollection{
   year={2013},
   isbn={978-1-62703-310-7},
@@ -116,4 +116,4 @@ We have published a [http://link.springer.com/protocol/10.1007%2F978-1-62703-311
   pages={105-122},
   language={English}
   }
- 
+</code> 
