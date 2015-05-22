@@ -75,10 +75,6 @@ To use '''Groovy''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Gr
 ===Creating Your own Templates===
 To write your own templates you need to understand the concept the of the RGG-XML. The documentation, example and a "How to..." you can find on the '''[https://github.com/knime-mpicbg/knime-scripting/wiki/RGG-XML RGG-page]'''.
 
-
-
-
-
 <br>
 
 == License and Support ==
@@ -90,3 +86,34 @@ The MATLAB back-end, also called mpicbg-matlab, is Published under the [http://w
 
 
 Feel welcome to contact us ([mailto:antje.janosch@mpi-cbg.de Antje]) if you want to contribute to this project, have suggestions, found bugs, or want to tell us about your vision about how scripting languages might integrate into Knime<br>
+
+== Citations and Aknowledgements ==
+
+Please acknowledge or cite this website if you have used this KNIME extension in your work and found it helpful:
+
+  https://github.com/knime-mpicbg/knime-scripting/wiki
+
+If you want to mention our institution use this:
+
+  High-Throughput Technology Development Studio (TDS)
+  Max Planck Institute of Molecular Cell Biology and Genetics (MPI-CBG)
+
+We have published a [http://link.springer.com/protocol/10.1007%2F978-1-62703-311-4_8# book chapter] on open source software tools for high-content screening, where we introduced the Scripting Integration and HCS-Tools for KNIME. Feel free to add this as a citation. Here is the citation in BibTeX format:
+
+  @incollection{
+  year={2013},
+  isbn={978-1-62703-310-7},
+  booktitle={Target Identification and Validation in Drug Discovery},
+  volume={986},
+  series={Methods in Molecular Biology},
+  editor={Moll, Jurgen and Colombo, Riccardo},
+  doi={10.1007/978-1-62703-311-4_8},
+  title={CellProfiler and KNIME: Open Source Tools for High Content Screening},
+  url={http://dx.doi.org/10.1007/978-1-62703-311-4_8},
+  publisher={Humana Press},
+  keywords={High content screening; Image processing; Statistics; Open Source; CellProfiler; KNIME; Distributed computing},
+  author={Stöter, Martin and Niederlein, Antje and Barsacchi, Rico and Meyenhofer, Felix and Brandl, Holger and Bickle, Marc},
+  pages={105-122},
+  language={English}
+  }
+ 
