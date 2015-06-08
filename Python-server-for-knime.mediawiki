@@ -57,7 +57,7 @@ To use all templates install these packages in your Python installation.
 The plot 'Venn Diagramm' depends on the external package '[https://pypi.python.org/pypi/matplotlib-venn matplotlib-venn]'. These instructions should help you to install this package under Windows:
 * run Anaconda Command Prompt under administrator rights (maybe it works also without admin rights!?)
 * on command prompt change directory to anaconda program, eg: (may this is also not needed!?)
-<pre> cd "C:\Program Files\Anaconda\" <\pre>
+<pre> cd "C:\Program Files\Anaconda\" </pre>
 * install package by running:
 <pre> easy_install matplotlib_venn </pre>
 * restart Anaconda or iPython and you should be able to import package using: import matplotlib_venn
