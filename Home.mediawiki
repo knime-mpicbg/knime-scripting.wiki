@@ -18,6 +18,9 @@ The latest version the Scripting tools is available from the [http://tech.knime.
 == R ==
 The [http://www.r-project.org/ R] integration uses [http://rosuda.org/Rserve/ Rserve] as a back-end to communicate with your local R installation or one on a remote server. You can find a detailed description on how setup the back-end at the [[R server for knime|R-Server installation instructions]].
 
+=== Generic R ===
+The R integration provides nodes to hand through the whole R workspace. Descriptions on how to use these nodes can be found here: [[Generic R]].
+
 == Python ==
 The [http://www.python.org/ Python] integration supports Python 2.x (recommended version 2.7).
 It runs either with a local Python installation or on a remote python server. Follow the description on how to setup the [[Python server for knime|Python installation]].
