@@ -58,6 +58,30 @@ embedding one of the following keywords in the template allows referring to diff
 |
 |}
 
+=== Flow variables ===
+Flow variables from KNIME can be used within templates. To accesss the variable use:
+* FLOWVAR(variable_name)
+
+The template could look like this:
+* <textfield label="template text:" var="my_flow-variable" data-type="text" default-value= "" size="10" />
+If you type FLOWVAR(variable_name) in the GUI, then the R Code would look like this:
+* my_flow-variable <- "FLOWVAR(variable_name)"
+Finally the FLOWVAR(variable_name) will be replaced with the variable value.
+* my_flow-variable <- "variable_value"
+
+Currently only certain characters are allowed as variable name:
+* alphabetic characters, numbers, spaces, and underscores
+Currently the RexEx that searches for flow variable expressions looks like this:
+* FLOWVAR[(][\w\d\_ ]*[)]
+Dont use:
+* minus
+
+The flow variables of KNIME can be also used in the same way in the Output tab of the Plot and Snippet nodes. As file name for the output you could define e.g.
+* ...path/MyPlot_FLOWVAR(variable_name)_beautiful.png
+
+Please make sure that no strange characters within the variable values cause the node to fail:
+* e.g. variable value = my "cool" data, (the " will cause the R code to fail)
+* e.g. variable value = Count*(objects) , (the * will cause the R code to fail if used as a file name)
 
 === Template example ===
 Bellow is a simple example of a R-template and the resulting configuration dialog. Once the template is written and referenced in the KNIME preferences of your KNIME installation (Preferences > KNIME > R-Scripting), the template is loaded when the Plot node is dragged from the node repository to the workbench.
