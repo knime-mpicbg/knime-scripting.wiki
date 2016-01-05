@@ -80,6 +80,11 @@ To write your own templates you need to understand the concept the of the RGG-XM
 
 <br>
 
+== Using flow variables of KNIME within Templates / R code ==
+Flow variables of KNIME can also be accessed within the templates or R code. A short documentation how to used flow variables you can find here '''[https://github.com/knime-mpicbg/knime-scripting/wiki/RGG-XML#Flow_variables here]'''.
+
+<br>
+
 = License and Support =
 
 The scripting nodes are released under the GNU General Public License, Version 3 (including certain additional permissions according to Sec. 7 of the GPL Ver. 3).<br>Source code/SCM access is available/granted on request. So is the mpicbg-python module (Python back-end).
