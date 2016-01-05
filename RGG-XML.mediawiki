@@ -63,11 +63,11 @@ Flow variables from KNIME can be used within templates. To accesss the variable 
 * FLOWVAR(variable_name)
 
 The template could look like this:
-* <textfield label="template text:" var="my_flow-variable" data-type="text" default-value= "" size="10" />
+ <textfield label="template text:" var="my_flow-variable" data-type="text" default-value= "" size="10" />
 If you type FLOWVAR(variable_name) in the GUI, then the R Code would look like this:
-* my_flow-variable <- "FLOWVAR(variable_name)"
+ my_flow-variable <- "FLOWVAR(variable_name)"
 Finally the FLOWVAR(variable_name) will be replaced with the variable value.
-* my_flow-variable <- "variable_value"
+ my_flow-variable <- "variable_value"
 
 Currently only certain characters are allowed as variable name:
 * alphabetic characters, numbers, spaces, and underscores
