@@ -24,11 +24,17 @@ Some of the elements defined in the header can be referred to later in the actua
 
 === Tags ===
 Most of the xml tags are described in the [http://rgg.r-forge.r-project.org/docs.html official rgg web-page]. However, to fit KNIME's default dialog components, there are a few special tags:
- <panellistbox/>
+==== panellistbox ====
+ <panellistbox label="Numerical attributes" items="$$$NUM_ATTRIBUTES$$$" span="full"/>
 It's options are the the standard ones.
 
 [[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Knime_panellistbox.png|align=center]]
 
+==== filechooser ====
+Tag for file choosing GUI is:
+  <filechooser label="CSV" description="Csv files" extensions="csv" fileselection-mode="files-only"/>
+If you want to choose a directory use "directories-only" as mode:
+  <filechooser label="Image Folder" description="Folder with images" fileselection-mode="directories-only"/>
 
 ===Key words (column chooser) ===
 embedding one of the following keywords in the template allows referring to different content:
