@@ -89,6 +89,18 @@ Please make sure that no strange characters within the variable values cause the
 * e.g. variable value = my "cool" data, (the " will cause the R code to fail)
 * e.g. variable value = Count*(objects) , (the * will cause the R code to fail if used as a file name)
 
+=== Python Specifics ===
+The XML tag "checkbox" from RGG sends back a "TRUE" or "FALSE", which is the way booleans are expressed in R. However, in python booleans are expressed as "True" or "False" which leads to errors in the python script. Here are two workarounds for usage of the checkbox tag in python templates:
+
+* 1. The template could look like this (set the XML in "" to handle it as text):
+ show_legend = "<checkbox label="show legend" selected="true" span="full"/>"
+
+...and your python code should look like this:
+ if show_legend == "TRUE":
+
+* 2. Use the extended attributes of the checkbox tag:
+ show_legend = <checkbox label="show legend" selected="true" return-value-by-selected="True" return-value-by-notselected="False"/>
+
 === Template example ===
 Bellow is a simple example of a R-template and the resulting configuration dialog. Once the template is written and referenced in the KNIME preferences of your KNIME installation (Preferences > KNIME > R-Scripting), the template is loaded when the Plot node is dragged from the node repository to the workbench.
 
