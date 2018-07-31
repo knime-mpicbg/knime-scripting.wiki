@@ -90,11 +90,7 @@ Flow variables of KNIME can also be accessed within the templates or R code. A s
 
 = License and Support =
 
-The scripting nodes are released under the GNU General Public License, Version 3 (including certain additional permissions according to Sec. 7 of the GPL Ver. 3).<br>Source code/SCM access is available/granted on request. So is the mpicbg-python module (Python back-end).
-
-
-The MATLAB back-end, also called mpicbg-matlab, is Published under the [http://www.opensource.org/licenses/bsd-license.php BSD-License]. The user has to make absolutly sure to be confrom to the user licensce agreemen he has with Mathworks. Usually, to use the matlab nodes, a Network concurrent license for MATLAB is required for multiple people accessing it. 
-
+The scripting nodes are released under the 3-clause BSD.
 
 Feel welcome to contact us ([mailto:antje.janosch@mpi-cbg.de Antje]) if you want to contribute to this project, have suggestions, found bugs, or want to tell us about your vision about how scripting languages might integrate into Knime<br>
 
