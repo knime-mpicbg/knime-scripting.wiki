@@ -5,10 +5,14 @@ There are two options:
 
 == How to setup a local R-Server  ==
 * download R and install it on your computer
-* start R and install the '''Rserve package''' (or that within the command line R-shell)
-** copy & paste this line in to R and execute
-** this will install the required package. You need to execute this just once.
+* '''IMPORTANT: up to R version 3.4 you can follow these steps'''
+** start R and install the '''Rserve package'''
+*** copy & paste this line in to R and execute
+*** this will install the required package. You need to execute this just once.
 <pre>install.packages("Rserve");</pre>
+* '''IMPORTANT: since R version 3.5 you have to follow these steps'''
+** follow installation instructions on [[https://www.rforge.net/Rserve/doc.html#inst]]
+
 * start the R-server
 ** copy & paste this line in to R and execute
 ** this will make R to listen for requests from Knime. You need to do this is if no Rserve process is running (e.g. after restart of the computer).
