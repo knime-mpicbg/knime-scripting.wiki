@@ -137,7 +137,6 @@ install.packages('alr3');
 install.packages('car');
 install.packages('ellipse');
 install.packages('ggplot2');
-install.packages('grDevices');
 install.packages('grid');
 install.packages('lattice');
 install.packages('pROC');
