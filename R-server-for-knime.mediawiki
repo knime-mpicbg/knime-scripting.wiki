@@ -129,13 +129,22 @@ These are the links to the templates and might need to be entered into the KNIME
 <pre>https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/R/snippet-templates.txt</pre>
 
 To install all required packages, run the following lines once in R. 
-<pre>install.packages('corrgram');
+<pre>install.packages('IDPmisc');
+install.packages('MASS');
+install.packages('NCBI2R');
+install.packages('RColorBrewer');
 install.packages('alr3');
-install.packages('ggplot2');
-install.packages('reshape');
-install.packages('drc');
+install.packages('car');
 install.packages('ellipse');
-install.packages("IDPmisc");
-install.packages("NCBI2R");
-install.packages("pROC");
+install.packages('ggplot2');
+install.packages('grDevices');
+install.packages('grid');
+install.packages('lattice');
+install.packages('pROC');
+install.packages('plyr');
+install.packages('reshape');
+install.packages('scales');
+install.packages('tidyr');
+install.packages('corrgram');
+install.packages('drc');
 </pre>
