@@ -111,7 +111,7 @@ Finally there is a straight forward way to have Rserve started during the boot s
 <br>
 
 == How to set up connection to KNIME ==
-Go to  ''KNIME &gt; Preferences &gt; KNIME &gt; R-Scriping'' to tell KNIME who to talk to.
+Go to  ''KNIME &gt; Preferences &gt; KNIME &gt; R-Scripting'' to tell KNIME who to talk to.
  host: localhost (or IP or DNS of computer running the remote R-server)
  port: 6311
 * to check the connection drag and drop a R Snippet node and connect to some data
