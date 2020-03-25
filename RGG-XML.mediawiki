@@ -152,12 +152,16 @@ If the configuration of the node throws error after loading/editing a template:
 # The best way of trouble shooting is to take an old/working template and copy/paste step-by-step the new RGG-code and find out where it fails
 # Check that quotation is correct:
 ## " is ok, ” doesn't work (SmartQuotes substitution by TextEdit/MAC)
-## but, ” is allowed e.g. as text in separator and labelarea expressions and in commented code 
+## but, ” is allowed e.g. as text in separator and label area expressions and in commented code 
 # Some special characters are forbidden in RGG:
 ## even in commented code(#)!
 ## or in column names in KNIME
 e.g.:
  <,>,&
+If you really have to use these characters within the RGG code, this is the right way of using them:
+ &lt;, &gt;, &amp;
+Further information: [http://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references]
+
 Check that quotation is correct: " is ok, ” doesn't work (SmartQuotes substitution by TextEdit/MAC).
 <br>
 These characters are ok to use:
