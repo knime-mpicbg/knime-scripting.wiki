@@ -79,8 +79,10 @@ Currently only certain characters are allowed as variable name:
 * alphabetic characters, numbers, spaces, and underscores
 Currently the RexEx that searches for flow variable expressions looks like this:
 * FLOWVAR[(][\w\d\_ ]*[)]
+* ...in other words: use only characters, numbers and under scores
+
 Dont use:
-* minus
+* minus, spaces, dots, brackets, etc. (e.g. -, ,.,(,),+,... dont work)
 
 The flow variables of KNIME can be also used in the same way in the Output tab of the Plot and Snippet nodes. As file name for the output you could define e.g.
 * ...path/MyPlot_FLOWVAR(variable_name)_beautiful.png
