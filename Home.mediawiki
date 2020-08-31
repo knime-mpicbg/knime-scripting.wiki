@@ -1,7 +1,7 @@
 = Overview =
 [[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Scripting-Nodes.png]]
 
-Knime provides powerful and flexible means to mine data. However, as many methods are implemented just for data modeling languages like R or Matlab, it is crucial to integrate these languages into Knime. To some extent this is already possible. However, from our daily work we’ve learned that many users need to use scripts without having any background in scripting. Thus we implemented a new open source scripting integration framework for Knime, which is based on RGG templates [1]. Its main purpose is to hide the script complexity behind a user-friendly graphical interface. Furthermore, our approach goes beyond the existing integration of R as it provides better and more flexible graphics support, flow variable support and an easy-to-extend server-based script template repository. 
+Knime provides powerful and flexible means to mine data. However, as many methods are implemented just for data modeling languages like R or Matlab, it is crucial to integrate these languages into Knime. To some extent this is already possible. However, from our daily work we’ve learned that many users need to use scripts without having any background in scripting. Thus we implemented a new open source scripting integration framework for Knime, which is based on RGG templates [1]. Its main purpose is to hide the script complexity behind a user-friendly graphical interface. Furthermore, our approach provides the sharing of templates over central template repositories.
 
 [http://www.biomedcentral.com/1471-2105/10/74 1 RGG: A general GUI Framework for R scripts; Ilhami Visne, Bioinformatics, 2009, 10:74 ]
 
@@ -9,7 +9,10 @@ Knime provides powerful and flexible means to mine data. However, as many method
 
 = Installation =
 
-The latest version the Scripting tools is available from the [http://tech.knime.org/community Knime community repository]. To install them, just add the community update site url to Knime and select the scripting extensions from the list.
+The latest stable build is available as Trusted KNIME Community Contribution and can be found at the following Update Site:
+[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Scripting-Installation.png]]
+
+The latest version the Scripting tools is available from the [http://update.knime.com/community-contributions/trunk Nightly Build] of the Knime Community Contributions. To install them, just add the community update site url to Knime and select the scripting extensions from the list.
 
 <br>
 
@@ -22,25 +25,20 @@ The [http://www.r-project.org/ R] integration uses [http://rosuda.org/Rserve/ Rs
 The R integration provides nodes to hand through the whole R workspace. Descriptions on how to use these nodes can be found here: [[Generic R]].
 
 == Python ==
-The [http://www.python.org/ Python] integration supports Python 2.x (recommended version 2.7).
-It runs either with a local Python installation or on a remote python server. Follow the description on how to setup the [[Python server for knime|Python installation]].
+The [http://www.python.org/ Python] integration supports Python3 and 2.x (recommended version 2.7).
 
 == Groovy ==
-[http://groovy.codehaus.org/ Groovy] is the dynamic version of Java. It can run locally and uses the same JVM as KNIME itself. In other words it does not need an additional back-end, the nodes alone do the trick.
+[http://groovy.codehaus.org/ Groovy] is the dynamic version of Java. It can run locally and uses the same JVM as KNIME itself. In other words it does not need an additional back-end, the nodes alone does the trick.
 
 == MATLAB ==
-since the release [https://github.com/knime-mpicbg/knime-scripting/releases/tag/v2.0.3_knime2.11 2.0.3] the MATLAB scripting integrations needs a MATLAB installation on the local machine. On the other hand there is no more middleware nor additional configuration needed.
+since the release [https://github.com/knime-mpicbg/knime-scripting/releases/tag/v2.0.3_knime2.11 2.0.3] the MATLAB scripting integrations needs a MATLAB installation on the local machine. 
 
 === Matconsolectl bug and workaround ===
 spaces in the paths that are passed to matlab lead to errors. A quick and dirty workaround is to remove the space in the knime installation folders (and subsequently take care that no other spaces are used in the path).
-
-=== KNIME 2.9 and older ===
-The [http://www.mathworks.com/ MATLAB] integration uses [[Matlab server for knime|mpicbg-matlab]] as a backend to communicate with your local MATLAB installation or one on a remote server. You can find a detailed description on how setup the backend [[Matlab server for knime|here]].
-
 <br>
 
 = Scripting Templates =
-Our scripting framework is based on a template repository that contains rgg-templates along with description, categorization and optional previews (see screenshot). In contrast to similar products like RevoDeployR we've chosen a more simple but what we think more easy-to-use approach to deploy template collections. Templates are stored in plain text files that are supposed to follow a simple 3-fold header-description-templatecode schema. The desired template repository can be specified in the Knime preferences (iIndependenlty for each scripting language of course). By default the nodes link to template-files that focus on visualizations and processing-snippets used for HCS screening (Example: R plots, Example: R snippets). These templates supplement the HCS Tools. It is possible to hook in several template repository files at once.
+Our scripting framework is based on a template repository that contains RGG-templates along with description, categorization and optional previews (see screenshot). Templates are stored in plain text files that are supposed to follow a simple 3-fold header-description-templatecode schema. The desired template repository can be specified in the Knime preferences (Independently for each scripting language of course). By default the nodes link to template-files that focus on visualizations and processing-snippets used for HCS screening (Example: R plots, Example: R snippets). These templates supplement the HCS Tools. It is possible to hook in several template repository files at once.
 
 <br>
 
