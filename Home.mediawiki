@@ -57,22 +57,22 @@ You can explore the current set of figure templates and snippets:
 * [https://idisk.mpi-cbg.de/knime/scripting-gallery/Matlab/Matlab-snippets.html Matlab snippets]
 * [https://idisk.mpi-cbg.de/knime/scripting-gallery/Groovy/Groovy-snippets.html Groovy snippets]
 
-Here there are a couple of example templates.<br> To use '''R''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; R Scriping'' the following links in their respective field 
+Here there are a couple of example templates.<br> To use '''R''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; R Scripting'' the following links in their respective field 
 
  https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/R/figure-templates.txt
  https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/R/snippet-templates.txt
 
-To use '''Python''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Python Scriping'' the following links in their respective field 
+To use '''Python''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Python Scripting'' the following links in their respective field 
 
  https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/Python/figure-templates.txt
  https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/Python/script-templates.txt
 
-To use '''MATLAB''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Matlab Scriping'' the following links in their respective field 
+To use '''MATLAB''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Matlab Scripting'' the following links in their respective field 
 
  https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/Matlab/figure-templates.txt
  https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/Matlab/script-templates.txt
 
-To use '''Groovy''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Groovy Scriping'' the following links in their respective field 
+To use '''Groovy''' templates set in ''KNIME &gt; Preferences &gt; KNIME &gt; Groovy Scripting'' the following links in their respective field 
 
  https://raw.githubusercontent.com/knime-mpicbg/scripting-templates/master/knime-scripting-templates/Groovy/Groovy-templates.txt
 
@@ -92,7 +92,7 @@ The scripting nodes are released under the 3-clause BSD.
 
 Feel welcome to contact us ([mailto:antje.janosch@mpi-cbg.de Antje]) if you want to contribute to this project, have suggestions, found bugs, or want to tell us about your vision about how scripting languages might integrate into Knime<br>
 
-= Citations and Aknowledgements =
+= Citations and Acknowledgements =
 
 Please acknowledge or cite this website if you have used this KNIME extension in your work and found it helpful:
 
