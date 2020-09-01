@@ -1,0 +1,10 @@
+= Python Requirements =
+The Python nodes can work with local Python installations. Preference settings allow to set the path to a Python executable for Python3 and 2 respectively. Within the preferences the user has to make a choice whether he wants to use Python3 or 2. 
+
+= Python Nodes concept and architecture =
+
+= Open External =
+
+= Python Plots =
+== View ==
+== Output Options ==
