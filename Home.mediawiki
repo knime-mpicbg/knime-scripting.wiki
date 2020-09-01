@@ -24,8 +24,11 @@ The [http://www.r-project.org/ R] integration uses [http://rosuda.org/Rserve/ Rs
 === Generic R ===
 The R integration provides nodes to hand through the whole R workspace. Descriptions on how to use these nodes can be found here: [[Generic R]].
 
-== Python ==
-The [http://www.python.org/ Python] integration supports Python3 and 2.x (recommended version 2.7).
+== P== Python ==
+The Python integration supports Python3 and 2.x (recommended version 2.7). <br/>
+For further information visit the pages of the [[R server for knime|Python Scripting Integration]]  
+<br/><br/>
+[https://www.python.org/]
 
 == Groovy ==
 [http://groovy.codehaus.org/ Groovy] is the dynamic version of Java. It can run locally and uses the same JVM as KNIME itself. In other words it does not need an additional back-end, the nodes alone does the trick.
