@@ -24,7 +24,7 @@ The [http://www.r-project.org/ R] integration uses [http://rosuda.org/Rserve/ Rs
 === Generic R ===
 The R integration provides nodes to hand through the whole R workspace. Descriptions on how to use these nodes can be found here: [[Generic R]].
 
-== P== Python ==
+== Python ==
 The Python integration supports Python3 and 2.x (recommended version 2.7). <br/>
 For further information visit the pages of the [[R server for knime|Python Scripting Integration]]  
 <br/><br/>
