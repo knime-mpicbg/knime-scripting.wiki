@@ -26,7 +26,7 @@ The R integration provides nodes to hand through the whole R workspace. Descript
 
 == Python ==
 The Python integration supports Python3 and 2.x (recommended version 2.7). <br/>
-For further information visit the pages of the [[R server for knime|Python Scripting Integration]]  
+For further information visit the pages of the [[Python Integration|Python Scripting Integration]]  
 <br/><br/>
 [https://www.python.org/]
 
