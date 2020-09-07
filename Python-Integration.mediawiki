@@ -8,6 +8,32 @@ The Python nodes can work with local Python installations. Preference settings a
 The exchange format between the Python node and Python is CSV. The following table should provide an overview over data type support. KNIME RowIds are transferred as Pandas data frame index. <br/>
 Currently, experimental features of pandas 1.x, like consistent missing value support and string/boolean column types are not implemented.
 
+{|
+! KNIME Column => !! Pandas column <br/>(Representation of missing values) 	
+|-
+| String (or String Compatible) || Object <br/> NaN
+|-
+| Double || Float64 <br/> NaN
+|-
+| Int || Int64 or Float64 (if it contains missing values) <br/> NaN
+|-
+| Long || - <br/> (no way to represent missing values)
+|-
+| Bool || Bool <br/> True (bug in pandas import)
+|-
+| colspan="2" | '''Date/Time/Durations'''
+|-
+| LocalDate || Datetime64[ns] (no extreme value support) <br/> NaT
+|-
+| LocalDateTime || Datetime64[ns] (no extreme value support) <br/> NaT
+|-
+| LocalTime || Datetime64[ns] (adds the current date to the time!) <br/> NaT
+|-
+| Duration || Timedelta64 (Iso_8601 String import with parsing bugs on pandas side, recommendation to transfer as String instead) <br/> NaT
+|-
+| Period || Timedelta64 (Iso_8601 String import with parsing bugs on pandas side, recommendation to transfer as String instead) <br/> NaT
+|}
+
 = Open External =
 
 = Python Plots =
