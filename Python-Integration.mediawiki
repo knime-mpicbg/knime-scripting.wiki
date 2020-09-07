@@ -4,6 +4,9 @@ The Python nodes can work with local Python installations. Preference settings a
 [[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_Preferences.png]]
 
 = Python Nodes concept and architecture =
+== Data transfer to/from Python ==
+The exchange format between the Python node and Python is CSV. The following table should provide an overview over data type support. KNIME RowIds are transferred as Pandas data frame index. <br/>
+Currently, experimental features of pandas 1.x, like consistent missing value support and string/boolean column types are not implemented.
 
 = Open External =
 
