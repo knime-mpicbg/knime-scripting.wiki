@@ -1,6 +1,8 @@
 = Python Requirements =
 The Python nodes can work with local Python installations. Preference settings allow to set the path to a Python executable for Python3 and 2 respectively. Within the preferences the user has to make a choice whether he wants to use Python3 or 2. 
 
+[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_Preferences.png]]
+
 = Python Nodes concept and architecture =
 
 = Open External =
