@@ -34,6 +34,28 @@ Currently, experimental features of pandas 1.x, like consistent missing value su
 | Period || Timedelta64 (Iso_8601 String import with parsing bugs on pandas side, recommendation to transfer as String instead) <br/> NaT
 |}
 
+{|
+! Pandas Column => <br/>(support of missing values) 	!! KNIME column 
+|-
+| Object (no transfer of '\r' or '\\') <br/> NaN || String
+|-
+| Float64 <br/> NaN || Double
+|-
+| Int64 || Long
+|-
+| Bool || Bool
+|-
+| colspan="2" | '''datetime/timedelta'''
+|-
+| Datetime64 <br/> NaT || LocalDateTime (trucated to microseconds due to a pandas export bug)
+|-
+| Timedelta64 <br/> NaT || Duration (parsed Iso_8601 String)
+|}
+
+== Scripting Basics ==
+Every Python node comes along with an example script which should work right away. A KNIME input table will be made available to Python as Pandas dataframe named '''kIn'''. A Pandas dataframe named '''pyOut''' is expected to be returned to KNIME.<br/>
+KNIME flow variables can be used with the template 'FLOWVAR(myFlowVariableName)'. This part of the code is then replaced with the content of the variable before execution.
+
 = Open External =
 
 = Python Plots =
