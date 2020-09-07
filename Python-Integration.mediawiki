@@ -57,6 +57,10 @@ Every Python node comes along with an example script which should work right awa
 KNIME flow variables can be used with the template 'FLOWVAR(myFlowVariableName)'. This part of the code is then replaced with the content of the variable before execution.
 
 = Open External =
+Every Python node has the option to push the input table(s) and the given script to an external Python session to provide a way of troubleshooting or prototyping.<br/>
+[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_OpenExternal.png]]
+There are two ways 
+* command line call of Python (given the executable of the preference settings) and a prepared script which reads in the KNIME input table. The Python code of the node will then be available as clipboard content
 
 = Python Plots =
 == View ==
