@@ -1,6 +1,8 @@
+''(valid for Python Integration >= 4.1, 2020-09)''
+
 = Requirements =
 To be able to use Jupyter for the 'Open external' mode of the scripting nodes Jupyter needs to be installed. 
-== Jupyter kernelspecs from conda environments (created 2020-09)==
+== Jupyter kernelspecs from conda environments ==
 If the user works with conda environments, the following procedure can be recommended:
 <ul>
 <li> Install Jupyter within the base environment
