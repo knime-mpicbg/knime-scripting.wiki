@@ -104,3 +104,6 @@ Resolutions in dots per inch. Valid for all images (view, port and exported file
 * FLOWVAR(variable name) to use flow variable values in the file name.
 
 == View ==
+<p>The view shows a PNG with the given dimensions and the given DPI. At the lower left corner image dimensions are shown. Now, if the user resizes the image it will be rescaled which might not look very nice. But the user can force a recreation of that image by a double click on it with the new dimensions (which are still shown in the lower left corner).</p>
+[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_Plot_View1.png]]
+[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_Plot_View2.png]]<br/>
