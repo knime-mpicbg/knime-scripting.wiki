@@ -79,5 +79,28 @@ Nothing to do. A terminal (Mac/Linux) or Powershell (Windows) window will be ope
 Will be explained a bit more in detail at an extra Wiki-Page as it is planned to provide it for the R-nodes too. <br/>
 [[Jupyter Preferences]]
 = Python Plots =
-== View ==
+Python Plots do provide the created image in at least two ways:<br/>
+[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_Plot_Images_2.png]]<br/>
 == Output Options ==
+The plot node offers an additional configuration tab to provide basic control over some image features.<br/>
+[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_Plots_Configuration.png]]<br/>
+=== File Type ===
+Only valid for file export, not for Image Port or Node View<br>
+Support of
+* PNG
+* JPEG
+* SVG
+* PDF
+* TIF
+=== Image Dimensions ===
+Image width and height in pixel
+=== DPI ===
+Resolutions in dots per inch. Valid for all images (view, port and exported file)
+=== File Name ===
+<p>If a filename is given and if the box "Write image to file" is checked, the image is exported as file. If the image already exists, it will be overwritten if the checkbox for overwriting is checked. The filename supports the following templates:</p>
+* $$DATE$$ for the current date,
+* $$USER$$ for the user name,
+* $$WS$$ for the workspace directory, and
+* FLOWVAR(variable name) to use flow variable values in the file name.
+
+== View ==
