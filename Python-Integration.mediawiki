@@ -58,10 +58,17 @@ KNIME flow variables can be used with the template 'FLOWVAR(myFlowVariableName)'
 
 = Open External =
 Every Python node has the option to push the input table(s) and the given script to an external Python session to provide a way of troubleshooting or prototyping.<br/>
-[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_OpenExternal.png]]
-There are two ways 
+[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_OpenExternal.png]]<br/>
+There are two ways:
 * command line call of Python (given the executable of the preference settings) and a prepared script which reads in the KNIME input table. The Python code of the node will then be available as clipboard content
-
+* launching a Jupyter notebook which is prepared to read in the KNIME input table from the CSV-file and already contains the Python code of the node as well as procedures to export the result to CSV
+The user can adapt the preference settings to his needs.
+[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_OpenExternal_Preferences.png]]<br/>
+== Command Line Setup ==
+Nothing to do. A terminal (Mac/Linux) or Powershell (Windows) window will be opened and the selected Python executable is called with the prepared Python script. The Python code of the node is provided as clipboard content.
+== Jupyter Setup ==
+Will be explained a bit more in detail at an extra Wiki-Page as it is planned to provide it for the R-nodes too. <br/>
+[[Jupyter Preferences]]
 = Python Plots =
 == View ==
 == Output Options ==
