@@ -1,6 +1,6 @@
 = Requirements =
 To be able to use Jupyter for the 'Open external' mode of the scripting nodes Jupyter needs to be installed. 
-== Jupyter with conda environments ==
+== Jupyter with conda environments (created 2020-09)==
 If the user works with conda environments, the following procedure can be recommended:
 <ul>
 <li> Install Jupyter within the base environment
@@ -10,7 +10,19 @@ conda install jupter
 </li>
 <li> Create a dedicated environment you want to work with in KNIME. As an example:
 <pre>
-conda create -n py3_knime python=3.7
+conda create -n {environment name} python=3.7
+</pre>
+<li>Register Jupyter kernel for that environment
+<pre>
+conda activate {environment name}
+conda install ipykernel
+python -m ipykernel install --user --name {environment name} --display-name "Python3 for KNIME ({environment name})"
+</pre>
+</li>
+<li>Check whether the registration has been successful
+<pre>
+conda deactivate
+jupyter kernelspec list
 </pre>
 </li>
 </ul>
