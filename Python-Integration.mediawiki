@@ -1,3 +1,5 @@
+(valid for Python Integration >= 4.1, 2020-09)
+
 = Python Requirements =
 The Python nodes can work with local Python installations. Preference settings allow to set the path to a Python executable for Python3 and 2 respectively. Within the preferences the user has to make a choice whether he wants to use Python3 or 2. 
 
