@@ -7,7 +7,7 @@ If the user works with conda environments, the following procedure can be recomm
 <ul>
 <li> Install Jupyter within the base environment
 <pre>
-conda install jupter
+conda install jupyter
 </pre>
 </li>
 <li> Create a dedicated environment you want to work with in KNIME. As an example:
