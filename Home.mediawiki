@@ -45,7 +45,7 @@ Our scripting framework is based on a template repository that contains RGG-temp
 
 <br>
 
-[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Templaterepository.png]]
+[[/images/Templaterepository.png]]
 
 <br>
 == Public Template Repository of the MPI-CBG ==
