@@ -1,5 +1,5 @@
 = Overview =
-[[/images/Scripting-Nodes.png|test]]
+[[/images/Scripting-Nodes.png|nodes]]
 
 Knime provides powerful and flexible means to mine data. However, as many methods are implemented just for data modeling languages like R or Matlab, it is crucial to integrate these languages into Knime. To some extent this is already possible. However, from our daily work we’ve learned that many users need to use scripts without having any background in scripting. Thus we implemented a new open source scripting integration framework for Knime, which is based on RGG templates [1]. Its main purpose is to hide the script complexity behind a user-friendly graphical interface. Furthermore, our approach provides the sharing of templates over central template repositories.
 
@@ -10,7 +10,7 @@ Knime provides powerful and flexible means to mine data. However, as many method
 = Installation =
 
 The latest stable build is available as Trusted KNIME Community Contribution and can be found at the following Update Site:
-[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Scripting-Installation.png]]
+[[/images/Scripting-Installation.png|installation]]
 
 The latest version the Scripting tools is available from the [http://update.knime.com/community-contributions/trunk Nightly Build] of the Knime Community Contributions. To install them, just add the community update site url to Knime and select the scripting extensions from the list.
 
