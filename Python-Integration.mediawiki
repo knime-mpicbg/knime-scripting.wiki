@@ -3,7 +3,7 @@
 = Python Requirements =
 The Python nodes can work with local Python installations. Preference settings allow to set the path to a Python executable for Python3 and 2 respectively. Within the preferences the user has to make a choice whether he wants to use Python3 or 2. 
 
-[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_Preferences.png]]
+[[/images/Python_Preferences.png]]
 
 == Required Packages ==
 <pre>
@@ -67,12 +67,12 @@ KNIME flow variables can be used with the template 'FLOWVAR(myFlowVariableName)'
 
 = Open External =
 Every Python node has the option to push the input table(s) and the given script to an external Python session to provide a way of troubleshooting or prototyping.<br/>
-[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_OpenExternal.png]]<br/>
+[[/images/Python_OpenExternal.png]]<br/>
 There are two ways:
 * command line call of Python (given the executable of the preference settings) and a prepared script which reads in the KNIME input table. The Python code of the node will then be available as clipboard content
 * launching a Jupyter notebook which is prepared to read in the KNIME input table from the CSV-file and already contains the Python code of the node as well as procedures to export the result to CSV
 The user can adapt the preference settings to his needs.
-[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_OpenExternal_Preferences.png]]<br/>
+[[/images/Python_OpenExternal_Preferences.png]]<br/>
 == Command Line Setup ==
 Nothing to do. A terminal (Mac/Linux) or Powershell (Windows) window will be opened and the selected Python executable is called with the prepared Python script. The Python code of the node is provided as clipboard content.
 == Jupyter Setup ==
@@ -80,10 +80,10 @@ Will be explained a bit more in detail at an extra Wiki-Page as it is planned to
 [[Jupyter Preferences]]
 = Python Plots =
 Python Plots do provide the created image in at least two ways:<br/>
-[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_Plot_Images_2.png]]<br/>
+[[/images/Python_Plot_Images_2.png]]<br/>
 == Output Options ==
 The plot node offers an additional configuration tab to provide basic control over some image features.<br/>
-[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_Plots_Configuration.png]]<br/>
+[[/images/Python_Plots_Configuration.png]]<br/>
 === File Type ===
 Only valid for file export, not for Image Port or Node View<br>
 Support of
@@ -105,5 +105,5 @@ Resolutions in dots per inch. Valid for all images (view, port and exported file
 
 == View ==
 <p>The view shows a PNG with the given dimensions and the given DPI. At the lower left corner image dimensions are shown. Now, if the user resizes the image it will be rescaled which might not look very nice. But the user can force a recreation of that image by a double click on it with the new dimensions (which are still shown in the lower left corner).</p>
-[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_Plot_View1.png]]
-[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python_Plot_View2.png]]<br/>
+[[/images/Python_Plot_View1.png]]
+[[/images/Python_Plot_View2.png]]<br/>
