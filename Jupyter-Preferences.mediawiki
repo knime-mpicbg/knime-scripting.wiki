@@ -29,7 +29,7 @@ jupyter kernelspec list
 </li>
 </ul>
 = Jupyter Preferences in KNIME =
-[[https://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Jupyter_Preferences.png]]<br/>
+[[/images/Jupyter_Preferences.png]]<br/>
 As soon as the path to the Python executable is set, the drop-down lists for Python3-, Python2- and R-kernels will be filled with available kernels.<br>
 <p>As KNIME cannot take care of temporary files, each execution in 'Open External' mode will create a Jupyter notebook in a given location so that the user can take care of these files by himself without digging into temp-folder of the operating system. The path to a dedicated folder has to be set at the 'Notebook folder' setting.</p>
 <p>Finally the user can choose whether to open Jupyter in 'notebook' ot 'lab' mode. Lab-Mode is recommended as it is the next-generation user interface.</p>
