@@ -46,7 +46,7 @@ Then you need a small shell-script to execute the r-script (e.g. launch_R-server
  R CMD BATCH [path to your r-script]
 
 Finally we tell the OS to execute the script at startup (see the box on the right hand side).
-[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Launch_r-server_at_startup.png]] 
+[[/images/Launch_r-server_at_startup.png]] 
 
 You can check if the Rserver is running by starting the "Activity Monitor" verifying if there is a process called '''Rserve'''.
 <br>
