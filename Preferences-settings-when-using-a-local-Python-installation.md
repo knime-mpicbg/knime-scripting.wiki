@@ -1,6 +1,6 @@
 The default preferences settings look like this:
 
-[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/default_python_settings.png]]
+[[/images/default_python_settings.png]]
 
 As long as "Run python scripts on local system" is check, server settings will be ignored (host, port).
 
